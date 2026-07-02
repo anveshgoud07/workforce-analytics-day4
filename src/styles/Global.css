@@ -1,0 +1,82 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    font-family:"Poppins",sans-serif;
+    background:#f4f7fc;
+    color:#1f2937;
+}
+
+/* Root */
+#root{
+    min-height:100vh;
+}
+
+/* Links */
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+/* List */
+ul{
+    list-style:none;
+}
+
+/* Images */
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* Button */
+button{
+    font-family:inherit;
+}
+
+/* Input */
+input,
+select{
+    font-family:inherit;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#e5e7eb;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#1d4ed8;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+body{
+    font-size:14px;
+}
+
+}

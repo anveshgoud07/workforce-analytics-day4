@@ -1,0 +1,35 @@
+.status-filter{
+
+    min-width:180px;
+
+}
+
+.status-select{
+
+    width:100%;
+
+    padding:12px 16px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:8px;
+
+    background:#ffffff;
+
+    outline:none;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.status-select:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 6px rgba(37,99,235,.3);
+
+}

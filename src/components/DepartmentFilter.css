@@ -1,0 +1,20 @@
+.department-filter{
+    min-width:220px;
+}
+
+.department-select{
+    width:100%;
+    padding:12px 16px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    background:#ffffff;
+    font-size:16px;
+    cursor:pointer;
+    outline:none;
+    transition:0.3s;
+}
+
+.department-select:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 6px rgba(37,99,235,0.3);
+}

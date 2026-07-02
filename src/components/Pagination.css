@@ -1,0 +1,135 @@
+/* ==========================
+   Pagination Wrapper
+========================== */
+
+.pagination-wrapper{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    margin:30px 0;
+    padding:20px;
+    background:#ffffff;
+    border-radius:16px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    flex-wrap:wrap;
+}
+
+/* ==========================
+   Rows Per Page
+========================== */
+
+.rows-container{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.rows-container label{
+    font-weight:600;
+    color:#334155;
+}
+
+.rows-container select{
+    padding:10px 15px;
+    border:1px solid #cbd5e1;
+    border-radius:8px;
+    background:#ffffff;
+    font-size:15px;
+    cursor:pointer;
+    outline:none;
+}
+
+.rows-container select:focus{
+    border-color:#2563eb;
+}
+
+/* ==========================
+   Pagination
+========================== */
+
+.pagination{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    flex-wrap:wrap;
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.pagination button{
+    min-width:42px;
+    padding:10px 16px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:#ffffff;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .3s ease;
+}
+
+.pagination button:hover:not(:disabled){
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+.pagination button:disabled{
+    background:#94a3b8;
+    cursor:not-allowed;
+    transform:none;
+}
+
+/* ==========================
+   Active Page
+========================== */
+
+.active-page{
+    background:#16a34a !important;
+    color:#ffffff;
+}
+
+/* ==========================
+   Mobile
+========================== */
+
+@media(max-width:768px){
+
+.pagination-wrapper{
+    flex-direction:column;
+    align-items:center;
+}
+
+.rows-container{
+    width:100%;
+    justify-content:center;
+}
+
+.pagination{
+    justify-content:center;
+}
+
+.pagination button{
+    padding:8px 12px;
+    font-size:14px;
+}
+
+}
+
+@media(max-width:480px){
+
+.pagination button{
+    min-width:36px;
+    padding:7px 10px;
+    font-size:13px;
+}
+
+.rows-container{
+    flex-direction:column;
+    gap:8px;
+}
+
+}
